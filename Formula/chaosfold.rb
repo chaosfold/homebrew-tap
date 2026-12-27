@@ -1,26 +1,22 @@
 class Chaosfold < Formula
   desc "Local-first long-term memory, workstreams, and live workbench for AI agents"
   homepage "https://chaosfold.dev"
-  version "0.1.3"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
-    if Hardware::CPU.arm?
-      url "https://github.com/chaosfold/chaosfold/releases/download/v0.1.3/chaosfold-aarch64-apple-darwin.tar.xz"
-      sha256 "ee1a837a2991d4468e17e91dd28f72fc5f1bb2bd41c71f456d501a03f6c91ba5"
-    else
-      url "https://github.com/chaosfold/chaosfold/releases/download/v0.1.3/chaosfold-x86_64-apple-darwin.tar.xz"
-      sha256 "2e2c5c7938a930b0970df8efa0a0ca7f6e9b57a8aca06acc7b52e54bfdf03b2b"
-    end
+    depends_on arch: :arm64
+    url "https://github.com/chaosfold/chaosfold/releases/download/v0.2.0/chaosfold-aarch64-apple-darwin.tar.xz"
+    sha256 "ffecd79ee4f23bea53bdbbe9f800f4d7b3b725c305818b530c5c570b9c283fa0"
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/chaosfold/chaosfold/releases/download/v0.1.3/chaosfold-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "4185d0d0f1a712586add5c7e4d0cec17620bd7c6e83d1b6cfd24aab5e2d3843d"
+      url "https://github.com/chaosfold/chaosfold/releases/download/v0.2.0/chaosfold-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "68bd7c2b32bec9cd6ea910df2714f6e46af554520d3973abbe58743345cf9180"
     else
-      url "https://github.com/chaosfold/chaosfold/releases/download/v0.1.3/chaosfold-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "aebcc3134d59bfddeb131f3867c757cef01afe1858e1ee7f1c2069b248e26fc8"
+      url "https://github.com/chaosfold/chaosfold/releases/download/v0.2.0/chaosfold-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a8e8a4fca9c15ff6d31cc87d110b4ecd4bd02a7f2bc000e24b121b8e06768272"
     end
   end
 
